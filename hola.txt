@@ -1,4 +1,0 @@
-Mi primer laboratorio DevOps
-Segundo cambio
-Cambio de prueba
-Cambio hecho en mi nueva rama
